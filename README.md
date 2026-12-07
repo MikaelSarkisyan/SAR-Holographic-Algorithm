@@ -1,4 +1,4 @@
-    # Synthetic Aperture Radar (SAR)
+# Synthetic Aperture Radar (SAR)
 
 ## Описание проекта
 
